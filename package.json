@@ -1,0 +1,23 @@
+{
+  "name": "lotto-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D physics lottery draw machine (Lotto Texas / Mega Millions) with wormholes, bumpers, slides, vacuums and accelerators",
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "vite build",
+    "serve": "node server/serve.mjs",
+    "start": "vite build && node server/serve.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@types/three": "^0.187.0",
+    "three": "^0.187.0",
+    "typescript": "~5.9.0",
+    "vite": "^8.0.0"
+  }
+}
